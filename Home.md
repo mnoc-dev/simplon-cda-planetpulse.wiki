@@ -24,7 +24,11 @@ This wiki contains the information needed to work on the project:
 
 ## Team
 
-To be completed with team members’ names.
+* Guiheneuf Melle
+* Derperces Viviane
+* Ruel Matthieu
+* Berenger Steve
+* Ravat Xavier
 
 ## Project Tracking
 
