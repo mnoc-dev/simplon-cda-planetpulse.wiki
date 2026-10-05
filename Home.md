@@ -1,0 +1,34 @@
+# 🌍 PlanetPulse
+
+Welcome to the **PlanetPulse** project wiki, a web application for tracking environmental indicators by country, such as CO₂ emissions.
+
+## Project Goal
+
+Design, develop, test, and deploy a functional prototype for a presentation to investors.
+
+## Planned Features
+
+- View a country’s environmental indicators.
+- Manage environmental indicators and targets.
+- Generate an AI-assisted environmental report.
+
+## Documentation
+
+This wiki contains the information needed to work on the project:
+
+- **Installation**: set up and run the project.
+- **Team Organization**: responsibilities and task tracking.
+- **Git Conventions**: branches, micro-commits, and Pull Requests.
+- **Architecture and Data**: technical structure and data sources.
+- **Testing and Deployment**: test and deploy the application.
+
+## Team
+
+To be completed with team members’ names.
+
+## Project Tracking
+
+Features and tasks are tracked in the PlanetPulse GitHub Projects board.
+
+Each team member contributes to the documentation and keeps it up to date as the project evolves.
+
