@@ -39,4 +39,4 @@ Each team member contributes to the documentation and keeps it up to date as the
 ## Graphical Chart
 
 
-<img width="1920" height="800" alt="Charte_graphique_planetpulse" src="https://github.com/user-attachments/assets/5e1e5365-aecb-415a-b67a-7a5ec4eaf50f" />
+<img width="1920" height="700" alt="Charte_graphique_planetpulse" src="https://github.com/user-attachments/assets/5e1e5365-aecb-415a-b67a-7a5ec4eaf50f" />
