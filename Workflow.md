@@ -1,0 +1,17 @@
+Here, our branch strategy to realize PlanetPulse.
+It's a gitflow-like strategy.
+
+**We have three fundamental branches (main, integration and develop):**
+
+* The "main" branch : when a complete feature is considered finished (could be delivered in production).
+* The"integration" branch : a test branch before the ready-state branch("main")
+
+PR will be between "develop" and "integration".
+
+* The "develop" branch : where we reassemble our code where we push often.
+
+***
+Feature/slice branch : development of specific functionality
+(example : "feature/create-environmental-indicator")
+
+<img width="748" height="663" alt="image" src="https://github.com/user-attachments/assets/fc0877e0-cf8e-4c2e-ae84-f49d0f541da7" />
