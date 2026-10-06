@@ -36,3 +36,7 @@ Features and tasks are tracked in the PlanetPulse GitHub Projects board.
 
 Each team member contributes to the documentation and keeps it up to date as the project evolves.
 
+## Graphical Chart
+
+
+<img width="1536" height="1024" alt="Charte_graphique_planetpulse" src="https://github.com/user-attachments/assets/5e1e5365-aecb-415a-b67a-7a5ec4eaf50f" />
