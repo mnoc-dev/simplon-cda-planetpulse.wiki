@@ -1,0 +1,22 @@
+## Git naming conventions:
+### Branch:
+- in lower case
+- slash as a delimiter between feature and issue
+- hyphen as a word's delimiter
+
+example : git branch "feature/import-countries"
+
+### Commit:
+- in lower case
+- hyphen as a delimiter
+- issue's number prefixed by '#'
+- authorized keywords :
+ - feat : add a new functionality
+ - fix : debug
+ - refactor : modify an existing functionality
+ - style : only for visual effect not affecting semantic parts of the code
+ - docs : create or update documentation
+ - test : add or modification tests
+
+example : git commit  -m  "#16 build corean-heart"
+
