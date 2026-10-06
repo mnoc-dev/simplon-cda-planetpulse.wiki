@@ -38,7 +38,7 @@ Each team member contributes to the documentation and keeps it up to date as the
 
 ## Links
 
-https://github.com/mnoc-dev/simplon-cda-planetpulse
+Project : https://github.com/mnoc-dev/simplon-cda-planetpulse
 
 
 Board : https://github.com/users/mnoc-dev/projects/1
