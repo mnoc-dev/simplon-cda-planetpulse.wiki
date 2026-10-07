@@ -34,6 +34,8 @@ This wiki contains the information needed to work on the project:
 
 Features and tasks are tracked in the PlanetPulse GitHub Projects board.
 
+We use T-shirt sizes (XS, S, M, L, XL) to estimate the relative complexity of each issue, rather than the time needed to complete it.
+
 Each team member contributes to the documentation and keeps it up to date as the project evolves.
 
 ## Links
