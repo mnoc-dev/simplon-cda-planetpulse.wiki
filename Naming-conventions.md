@@ -13,6 +13,7 @@ example : git branch "feature/import-countries"
 
 **authorized keywords :**
  - feat: add a new functionality
+ - add: button for validation
  - fix: debug
  - refactor: modify an existing functionality
  - style: only for visual effect not affecting semantic parts of the code
