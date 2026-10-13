@@ -5,4 +5,4 @@
 ![Create a note wireframes](https://github.com/user-attachments/assets/c9eedb84-8f30-4666-b0fc-0f7719b79b5d)
 
 ## Country list
-![Country list wireframes](https://github.com/user-attachments/assets/c27c8022-6f1e-4391-8508-631d8c09c865)
+![Country list wireframes](https://github.com/user-attachments/assets/cb8c887c-25ac-429b-844a-7f8bef19163f)
