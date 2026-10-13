@@ -10,7 +10,8 @@ example : git branch "feature/import-countries"
 - in lower case
 - hyphen as a delimiter
 - issue's number prefixed by '#'
-- authorized keywords:
+
+**authorized keywords :**
  - feat: add a new functionality
  - fix: debug
  - refactor: modify an existing functionality
