@@ -16,7 +16,7 @@ example : git branch "feature/import-countries"
  - refactor: modify an existing functionality
  - style: only for visual effect not affecting semantic parts of the code
  - docs: create or update documentation
- - test : add or modification tests
+ - test: add or modification tests
 
 example : git commit  -m  "#16 build: corean-heart"
 
