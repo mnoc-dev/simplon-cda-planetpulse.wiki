@@ -18,5 +18,5 @@ example : git branch "feature/import-countries"
  - docs : create or update documentation
  - test : add or modification tests
 
-example : git commit  -m  "#16 build corean-heart"
+example : git commit  -m  "#16 build: corean-heart"
 
