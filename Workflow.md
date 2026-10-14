@@ -23,25 +23,26 @@ Feature/slice branch : development of specific functionality
 Project is divided into 3 main layers : front, back and database.
 
 ```text
-front/
-├── index.html
-├── style.css
-├── main.js
-├── pages/
-│   ├── country-list.html
-│   ├── indicators.html
-│   ├── targets.html
-│   ├── reports.html
-│   └── notes.html
-└── components/
-    ├── commons/
-    │   └── component.js
-    └── targets/
-        ├── component1.js
-        └── component1.css
-    └── indicators/
-        ├── component1.js
-        └── component1.css
-backend/
-database/
+planetpulse/
+├── front/
+│   ├── index.html
+│   ├── style.css
+│   ├── main.js
+│   ├── pages/
+│   │   ├── country-list.html
+│   │   ├── indicators.html
+│   │   ├── targets.html
+│   │   ├── reports.html
+│   │   └── notes.html
+│   └── components/
+│       ├── commons/
+│       │   └── component.js
+│       ├── targets/
+│       │   ├── component1.js
+│       │   └── component1.css
+│       └── indicators/
+│           ├── component1.js
+│           └── component1.css
+├── backend/
+└── database/
 ```
