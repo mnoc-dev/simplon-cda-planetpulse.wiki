@@ -23,7 +23,7 @@ Feature/slice branch : development of specific functionality
 Project is divided into 3 main layers : front, back and database.
 
 ```text
-planetpulse/
+simplon-cda-planetpulse/
 ├── front/
 │   ├── index.html
 │   ├── style.css
