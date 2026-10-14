@@ -9,7 +9,8 @@
 
 
 ## add indicators
-<img width="498" height="193" alt="image" src="https://github.com/user-attachments/assets/297c7b01-c10f-481e-bc98-a2b68f8510ec" />
+![add indicator](https://github.com/user-attachments/assets/b0de1fdc-be46-4fe5-8811-65cf4ac8173c)
+
 
 ## Add targets
 ![Add targets](https://github.com/user-attachments/assets/a0581e18-7495-497e-a80d-7187c5fac7fe)
