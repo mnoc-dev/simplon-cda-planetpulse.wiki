@@ -1,3 +1,5 @@
+# Branch strategy
+
 Here, our branch strategy to realize PlanetPulse.
 It's a gitflow-like strategy.
 
@@ -15,3 +17,31 @@ Feature/slice branch : development of specific functionality
 (example : "feature/create-environmental-indicator")
 
 <img width="748" height="663" alt="image" src="https://github.com/user-attachments/assets/fc0877e0-cf8e-4c2e-ae84-f49d0f541da7" />
+
+# Folder arborescence
+
+Project is divided into 3 main layers : front, back and database.
+
+```text
+front/
+├── index.html
+├── style.css
+├── main.js
+├── pages/
+│   ├── country-list.html
+│   ├── indicators.html
+│   ├── targets.html
+│   ├── reports.html
+│   └── notes.html
+└── components/
+    ├── commons/
+    │   └── component.js
+    └── targets/
+        ├── component1.js
+        └── component1.css
+    └── indicators/
+        ├── component1.js
+        └── component1.css
+backend/
+database/
+```
