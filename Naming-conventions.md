@@ -22,3 +22,12 @@ example : git branch "feature/import-countries"
 
 example : git commit  -m  "#16 build: corean-heart"
 
+## Folders and files
+
+**Kebab case**
+- Front folders
+- html
+- css
+
+**Pascal case**
+- Javascript files
