@@ -35,7 +35,7 @@ simplon-cda-planetpulse/
 │   │   ├── reports.html
 │   │   └── notes.html
 │   └── components/
-│       ├── appComponent.js
+│       ├── AppComponent.js
 │       ├── commons/
 │       │   └── component.js
 │       ├── targets/
