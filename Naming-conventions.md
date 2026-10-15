@@ -11,7 +11,7 @@ example : git branch "feature/import-countries"
 - hyphen as a delimiter
 - issue's number prefixed by '#'
 
-**authorized keywords :**
+**authorized keywords(new words can be added along the project) :**
  - feat: add a new functionality
  - add: button for validation
  - fix: debug
