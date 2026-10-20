@@ -40,3 +40,6 @@ area | Russia = 17098242 Vatican = 0,44 | 82 numbers after comma |   | Numeric(
 <img width="450" height="306" alt="image" src="https://github.com/user-attachments/assets/9a3549df-c8ad-4806-b716-a486e0a6025a" />
 
 
+# Monitoring notes 
+![MCD](https://github.com/user-attachments/assets/22f7cac9-cfb8-4c4a-a6cc-b8f4cc26ee43) 
+![MLD](https://github.com/user-attachments/assets/998bae80-4d33-4429-b239-5195d2e184a6)
