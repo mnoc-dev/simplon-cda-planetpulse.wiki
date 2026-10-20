@@ -1,3 +1,4 @@
+# Country
 
 <img width="416" height="451" alt="image" src="https://github.com/user-attachments/assets/d4b56e03-96fa-44ad-be3f-dc6c98def40b" />
 
@@ -33,3 +34,9 @@ area | Russia = 17098242 Vatican = 0,44 | 82 numbers after comma |   | Numeric(
 
 
 </body>
+
+# Environmental targets
+<img width="450" height="299" alt="image" src="https://github.com/user-attachments/assets/335fc645-f354-4fe8-a9c5-a25482107792" />
+<img width="450" height="306" alt="image" src="https://github.com/user-attachments/assets/9a3549df-c8ad-4806-b716-a486e0a6025a" />
+
+
