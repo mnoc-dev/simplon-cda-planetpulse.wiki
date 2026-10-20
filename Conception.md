@@ -36,9 +36,27 @@ area | Russia = 17098242 Vatican = 0,44 | 82 numbers after comma |   | Numeric(
 </body>
 
 # Environmental targets
+
+## MCD, MLD-R
 <img width="450" height="299" alt="image" src="https://github.com/user-attachments/assets/335fc645-f354-4fe8-a9c5-a25482107792" />
 <img width="450" height="306" alt="image" src="https://github.com/user-attachments/assets/9a3549df-c8ad-4806-b716-a486e0a6025a" />
 
+## Data dictionary
+
+Data dictionary based on [World Bank](https://data.worldbank.org/) data
+
+| **Entity** | **Key** | **Conceptual name** | **Logical name** | **Description** | **Significant examples** | **Data type** | **Specifications** | **Constraints** |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| target | PK | Year | target_year | Year associated to the targets | 2020 | Integer | Superior to current year | Not null. Unique(1). |
+| target | | CO2 emission | co2_emission | Yearly CO2 emission in tonnes | 287.09Mt; 447.92Mt; 11,964.13Mt | Decimal | Min : 0,01 | |
+| target | | Renewable energy share | renewable_energy_share | Percentage of total renewable energy share in a country in a year | 16.80; 14.90; 50.00 | Decimal | Min : 0,01 | |
+| target | | Forest area | forest_area | Percentage of land spanning more than 0,5 hectares. Does not include land used for agriculture | 31.51; 23.24; 59.42 | Decimal | Min : 0,01 | |
+| target | | PM2.5 exposure | pm2_5_exposure | Yearly concentration of particulate matter in a year in microgram per cube meter | 11; 48 | Decimal | Min : 0,01 | |
+| country | FK | Country | country_iso_code | Country for which the targets are set| France, China, Brazil | Text | | Not null |
+
+(1) Year is unique per country
+
+Targets are optional but at least one must be provided
 
 # Monitoring notes 
 
