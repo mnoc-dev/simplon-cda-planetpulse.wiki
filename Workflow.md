@@ -28,6 +28,8 @@ simplon-cda-planetpulse/
 │   ├── index.html
 │   ├── style.css
 │   ├── main.js
+│   ├── assets/
+│   │    ├── images/
 │   ├── pages/
 │   │   ├── country-list.html
 │   │   ├── indicators.html
@@ -44,6 +46,10 @@ simplon-cda-planetpulse/
 │       └── indicators/
 │           ├── component1.js
 │           └── component1.css
-├── backend/
+├── back/
 └── database/
+    ├── src/
+        ├── ddl/
+        ├── dml/
+        ├── tests/
 ```
