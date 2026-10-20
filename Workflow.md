@@ -49,8 +49,8 @@ simplon-cda-planetpulse/
 │           └── component1.css
 ├── back/
 └── database/
+    ├── tests/
     ├── src/
-        ├── ddl/
         ├── dml/
-        ├── tests/
+        ├── ddl/
 ```
