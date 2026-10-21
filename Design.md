@@ -60,6 +60,9 @@ Targets are optional but at least one must be provided
 
 # Monitoring notes 
 
-<img width="425" height="360" alt="MCD" src="https://github.com/user-attachments/assets/e0e76f59-fe91-4673-a7b9-e07498228eeb" />
+<img width="425" height="360" alt="MCD" src="https://github.com/user-attachments/assets/b02fa4ae-b486-4dc2-8fd6-493058b07451" />
 
-<img width="425" height="360" alt="MLD" src="https://github.com/user-attachments/assets/546e3e0c-9cb7-4813-b97c-6e55fb592efe" />
+
+<img width="425" height="360" alt="MLD" src="https://github.com/user-attachments/assets/7d978fba-2192-4e8e-b14f-27689f6b545d" />
+
+
