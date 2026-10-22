@@ -61,7 +61,7 @@ COUNTRY | ISO code | iso_code | ISO code for each country | FR | Two-character c
 # Indicators
 
 <img width="1208" height="214" alt="mcd_brief_planet_pulse" src="https://github.com/user-attachments/assets/5a7888ef-0298-4ceb-ab2d-ccfa4c93bf5f" />
-<img width="547" height="591" alt="image" src="https://github.com/user-attachments/assets/b0e451b6-ae1b-47b0-9ff0-6b5711b5dc4b" />
+<img width="539" height="372" alt="image" src="https://github.com/user-attachments/assets/bc66a56c-854c-4cd2-ba29-a17301187899" />
 
 ### Indicators
 
