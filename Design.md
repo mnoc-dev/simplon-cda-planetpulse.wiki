@@ -46,6 +46,19 @@ Data dictionary based on [World Bank](https://data.worldbank.org/) data
 
 <img width="425" height="360" alt="MLD" src="https://github.com/user-attachments/assets/7d978fba-2192-4e8e-b14f-27689f6b545d" />
 
+## Data dictionary - NOTES
+
+Entity | Conceptual name | Logical name | Description | Example | Specifications | Postgres type | Constraints
+-- | -- | -- | -- | -- | -- | -- | --
+NOTES | creation date | creation_date | Creation date of the note that identifies each note | 2026-10-22 09:30:00+02 | Date and time with time zone | TIMESTAMPTZ | PK. MAND
+  | title | title | Title of the note | France energy report | Text (min: 1, max: 255) | VARCHAR(255) | MAND. NOT NULL
+  | date | date_report | Date of the data report | 2026-10-20 | Date | DATE | MAND. NOT NULL
+  | content | content | Comment or remark | Renewable energy production increased in 2025. | Text (min: 1, max: 10000) | VARCHAR(10000) | MAND. NOT NULL
+  | ISO code | iso_code | ISO code identifying the country associated with the note | FR | Two-character country code | CHAR(2) | FK. MAND. NOT NULL
+Entity | Conceptual name | Logical name | Description | Example | Specifications | Postgres type | Constraints
+COUNTRY | ISO code | iso_code | ISO code for each country | FR | Two-character country code | CHAR(2) | PK. MAND
+
+
 **Data dictionary legend**
 
 PK = Primary Key
