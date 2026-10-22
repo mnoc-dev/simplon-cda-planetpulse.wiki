@@ -4,36 +4,17 @@
 
 <img width="432" height="450" alt="image" src="https://github.com/user-attachments/assets/136550cb-d47c-4e32-81b2-58b609faf0c4" />
 
-<html>
-<body>
+Légende : PK = Primary Key | FK = Foreign Key | UN = Unique | MAND = Mandatory
 
-**Entity** | **Property** | **Logical property** | **Description** | **Constraints**
--- | -- | -- | -- | --
-COUNTRY | country name | country_name | the country name | Mandatory
-  | iso code | iso_code | 2 char’s code to define a country | PK
-  | population | population | number of people in a country | Mandatory
-  | url flag | url_flag | country’s flag in SVG format | Optional
-  | area | area_km | size of a country in km | Mandatory
-REGION |   |   |   |  
-  | region | region | The geographic region the country belongs to | PK
-SUBREGION |   |   |   |  
-  | subregion | subregion | The geographic sub-region the country belongs to  (united nations geoscheme) | PK
-  |   |   |   |  
-  |   |   |   |  
-  |   |   |   |  
-**Property** | **Example** | **Longest char number** | **Char number rounded** | **Postgres Type**
-  |   |   |   |  
- 
-country_name | Saint Helena Ascension and Tristan da Cunha | 43 | 50 | Varchar(50)
-region | South America | 13 | 20 | Varchar(20)
-subregion | Australia and New Zealand | 25 | 30 | Varchar(30)
-iso code | ZW Zimbabwe | 2 | 2 | Char(2)
-population | India =  1476625576 | 11 | 11 | Int
-url flag | https://flags.restcountries.com/v5/svg/as.svg | 45 |   | Varchar(50)
-area | Russia = 17098242 Vatican = 0,44 | 82 numbers after comma |   | Numeric(10,2)
-
-
-</body>
+| Entity | Conceptual name | Logical name | Description | Example | Specifications | Postgres type | Constraints |
+|---|---|---|---|---|---|---|---|
+| Country | country name | `country_name` | The country name | Saint Helena Ascension and Tristan da Cunha | 43 characters | `VARCHAR(50)` | MAND |
+|  | iso code | `iso_code` | 2-character code to define a country | ZW Zimbabwe | 2 characters | `CHAR(2)` | PK |
+|  | population | `population` | Number of people in a country | India = 1476625576 | 11 characters | `INT` | MAND |
+|  | url flag | `url_flag` | Country's flag in SVG format | https://flags.restcountries.com/v5/svg/as.svg | 45 characters | `VARCHAR(50)` | MAND |
+|  | area | `area_km` | Size of a country in km² | Russia = 17098242; Vatican = 0.44 | 8 digits before the decimal point, 2 after | `NUMERIC(10,2)` | MAND |
+| Region | region | `region` | The geographic region the country belongs to | South America | 13 characters | `VARCHAR(20)` | PK/FK |
+| Subregion | subregion | `subregion` | The geographic subregion the country belongs to (United Nations geoscheme) | Australia and New Zealand | 25 characters | `VARCHAR(30)` | PK/FK |
 
 # Environmental targets
 
