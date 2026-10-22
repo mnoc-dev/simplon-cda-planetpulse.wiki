@@ -6,13 +6,13 @@
 
 | Entity | Conceptual name | Logical name | Description | Example | Specifications | Postgres type | Constraints |
 |---|---|---|---|---|---|---|---|
-| Country | country name | `country_name` | The country name | Saint Helena Ascension and Tristan da Cunha | 43 characters | `VARCHAR(50)` | MAND |
-|  | iso code | `iso_code` | 2-character code to define a country | ZW Zimbabwe | 2 characters | `CHAR(2)` | PK |
-|  | population | `population` | Number of people in a country | India = 1476625576 | 11 characters | `INT` | MAND |
-|  | url flag | `url_flag` | Country's flag in SVG format | https://flags.restcountries.com/v5/svg/as.svg | 45 characters | `VARCHAR(50)` | MAND |
-|  | area | `area_km` | Size of a country in km² | Russia = 17098242; Vatican = 0.44 | 8 digits before the decimal point, 2 after | `NUMERIC(10,2)` | MAND |
-| Region | region | `region` | The geographic region the country belongs to | South America | 13 characters | `VARCHAR(20)` | PK/FK |
-| Subregion | subregion | `subregion` | The geographic subregion the country belongs to (United Nations geoscheme) | Australia and New Zealand | 25 characters | `VARCHAR(30)` | PK/FK |
+| Country | country name | country_name | The country name | Saint Helena Ascension and Tristan da Cunha | 43 characters | `VARCHAR(50)` | MAND |
+|  | iso code | iso_code | 2-character code to define a country | ZW Zimbabwe | 2 characters | `CHAR(2)` | PK |
+|  | population | population | Number of people in a country | India = 1476625576 | 11 characters | `INT` | MAND |
+|  | url flag | url_flag | Country's flag in SVG format | https://flags.restcountries.com/v5/svg/as.svg | 45 characters | `VARCHAR(50)` | MAND |
+|  | area | area_km | Size of a country in km² | Russia = 17098242; Vatican = 0.44 | 8 digits before the decimal point, 2 after | `NUMERIC(10,2)` | MAND |
+| Region | region | region | The geographic region the country belongs to | South America | 13 characters | `VARCHAR(20)` | PK/FK |
+| Subregion | subregion | subregion | The geographic subregion the country belongs to (United Nations geoscheme) | Australia and New Zealand | 25 characters | `VARCHAR(30)` | PK/FK |
 
 # Environmental targets
 
@@ -50,13 +50,13 @@ Data dictionary based on [World Bank](https://data.worldbank.org/) data
 
 Entity | Conceptual name | Logical name | Description | Example | Specifications | Postgres type | Constraints
 -- | -- | -- | -- | -- | -- | -- | --
-NOTES | creation date | creation_date | Creation date of the note that identifies each note | 2026-10-22 09:30:00+02 | Date and time with time zone | TIMESTAMPTZ | PK. MAND
-  | title | title | Title of the note | France energy report | Text (min: 1, max: 255) | VARCHAR(255) | MAND. NOT NULL
-  | date | date_report | Date of the data report | 2026-10-20 | Date | DATE | MAND. NOT NULL
-  | content | content | Comment or remark | Renewable energy production increased in 2025. | Text (min: 1, max: 10000) | VARCHAR(10000) | MAND. NOT NULL
-  | ISO code | iso_code | ISO code identifying the country associated with the note | FR | Two-character country code | CHAR(2) | FK. MAND. NOT NULL
-Entity | Conceptual name | Logical name | Description | Example | Specifications | Postgres type | Constraints
-COUNTRY | ISO code | iso_code | ISO code for each country | FR | Two-character country code | CHAR(2) | PK. MAND
+NOTES | creation date | creation_date | Creation date of the note that identifies each note | 2026-10-22 09:30:00+02 | Date and time with time zone | `TIMESTAMPTZ` | PK. MAND. NOT NULL
+  | title | title | Title of the note | France energy report | Text (min: 1, max: 255) | `VARCHAR(255)` | MAND. NOT NULL
+  | date | date_report | Date of the data report | 2026-10-20 | Date | `DATE` | MAND. NOT NULL
+  | content | content | Comment or remark | Renewable energy production increased in 2025. | Text (min: 1, max: 10000) | `VARCHAR(10000)` | MAND. NOT NULL
+  |
+| **Entity** | Conceptual name | Logical name | Description | Example | Specifications | Postgres type | Constraints
+COUNTRY | ISO code | iso_code | ISO code for each country | FR | Two-character country code | `CHAR(2)` | FK. MAND
 
 
 **Data dictionary legend**
