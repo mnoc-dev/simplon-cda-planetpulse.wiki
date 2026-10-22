@@ -31,3 +31,19 @@ example : git commit  -m  "#16 build: corean heart"
 
 **Pascal case**
 - Javascript files
+
+## Database file conventions
+we split our scripts in a 2-subfolders tree called "database" :
+
+
+### 1.src : directories "ddl" and "dml"
+
+**ddl:**
+
+- script-name.ddl.sql
+
+**dml:**
+
+- script-name.dml.sql
+
+### 2.test : only local
