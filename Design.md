@@ -4,8 +4,6 @@
 
 <img width="432" height="450" alt="image" src="https://github.com/user-attachments/assets/136550cb-d47c-4e32-81b2-58b609faf0c4" />
 
-Chart : PK = Primary Key | FK = Foreign Key | UN = Unique | MAND = Mandatory
-
 | Entity | Conceptual name | Logical name | Description | Example | Specifications | Postgres type | Constraints |
 |---|---|---|---|---|---|---|---|
 | Country | country name | `country_name` | The country name | Saint Helena Ascension and Tristan da Cunha | 43 characters | `VARCHAR(50)` | MAND |
@@ -26,18 +24,20 @@ Chart : PK = Primary Key | FK = Foreign Key | UN = Unique | MAND = Mandatory
 
 Data dictionary based on [World Bank](https://data.worldbank.org/) data
 
-| **Entity** | **Key** | **Conceptual name** | **Logical name** | **Description** | **Significant examples** | **Data type** | **Specifications** | **Constraints** |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| target | PK | Year | target_year | Year associated to the targets | 2020 | Integer | Superior to current year | Not null. Unique(1). |
-| target | | CO2 emission | co2_emission | Yearly CO2 emission in tonnes | 287.09Mt; 447.92Mt; 11,964.13Mt | Decimal | Min : 0,01 | |
-| target | | Renewable energy share | renewable_energy_share | Percentage of total renewable energy share in a country in a year | 16.80; 14.90; 50.00 | Decimal | Min : 0,01 | |
-| target | | Forest area | forest_area | Percentage of land spanning more than 0,5 hectares. Does not include land used for agriculture | 31.51; 23.24; 59.42 | Decimal | Min : 0,01 | |
-| target | | PM2.5 exposure | pm2_5_exposure | Yearly concentration of particulate matter in a year in microgram per cube meter | 11; 48 | Decimal | Min : 0,01 | |
-| country | FK | Country | country_iso_code | Country for which the targets are set| France, China, Brazil | Text | | Not null |
+| **Entity** | **Conceptual name**    | **Logical name**       | **Description**                                                                                | **Example**                     | **Specifications**       | **Postgres type** | **Constraints** |
+| :--------- | :--------------------- | :--------------------- | :--------------------------------------------------------------------------------------------- | :------------------------------ | :----------------------- | :---------------- | :-------------- |
+| target     | Year                   | target_year            | Year associated to the targets                                                                 | 2020                            | Superior to current year | Integer           | PK. UN(1)   |
+|            | CO2 emission           | co2_emission           | Yearly CO2 emission in tonnes                                                                  | 287.09Mt; 447.92Mt; 11,964.13Mt | Min : 0,01               | decimal(15,3)     | MAND(2)         |
+|            | Renewable energy share | renewable_energy_share | Percentage of total renewable energy share in a country in a year                              | 16.80; 14.90; 50.00             | Min : 0,01               | decimal(15,3)     | MAND(2)         |
+|            | Forest area            | forest_area            | Percentage of land spanning more than 0,5 hectares. Does not include land used for agriculture | 31.51; 23.24; 59.42             | Min : 0,01               | decimal(15,3)     | MAND(2)         |
+|            | PM2.5 exposure         | pm2_5_exposure         | Yearly concentration of  particulate matter in a year in microgram per cube meter              | 11; 48                          | Min : 0,01               | decimal(15,3)     | MAND(2)         |
+|            |                        |                        |                                                                                                |                                 |                          |                   |                 |
+| **Entity** | **Conceptual name**    | **Logical name**       | **Description**                                                                                | **Example**                     | **Specifications**       | **Postgres type** | **Constraints** |
+| country    | Country                | country_iso_code       | Country for which the targets are set                                                          | France, China, Brazil           |                          | varchar(2)        | FK. MAND        |
 
 (1) Year is unique per country
 
-Targets are optional but at least one must be provided
+(2) Targets are optional but at least one must be provided
 
 # Monitoring notes 
 
@@ -46,4 +46,13 @@ Targets are optional but at least one must be provided
 
 <img width="425" height="360" alt="MLD" src="https://github.com/user-attachments/assets/7d978fba-2192-4e8e-b14f-27689f6b545d" />
 
+**Data dictionary legend**
+
+PK = Primary Key
+
+FK = Foreign Key
+
+UN = Unique
+
+MAND = Mandatory
 
