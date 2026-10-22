@@ -4,7 +4,7 @@
 
 <img width="432" height="450" alt="image" src="https://github.com/user-attachments/assets/136550cb-d47c-4e32-81b2-58b609faf0c4" />
 
-Légende : PK = Primary Key | FK = Foreign Key | UN = Unique | MAND = Mandatory
+Chart : PK = Primary Key | FK = Foreign Key | UN = Unique | MAND = Mandatory
 
 | Entity | Conceptual name | Logical name | Description | Example | Specifications | Postgres type | Constraints |
 |---|---|---|---|---|---|---|---|
