@@ -60,18 +60,19 @@ COUNTRY | ISO code | iso_code | ISO code for each country | FR | Two-character c
 
 # Indicators
 
-<img width="1208" height="214" alt="mcd_brief_planet_pulse" src="https://github.com/user-attachments/assets/5a7888ef-0298-4ceb-ab2d-ccfa4c93bf5f" />
-<img width="539" height="372" alt="image" src="https://github.com/user-attachments/assets/bc66a56c-854c-4cd2-ba29-a17301187899" />
+<img width="734" height="243" alt="2026-10-23 12_11_05-Looping -  mcd_brief_planet_pulse" src="https://github.com/user-attachments/assets/07f9acaa-b69d-47b4-ac26-0a6fc71b9433" />
+
+<img width="416" height="270" alt="2026-10-23 12_14_04-Looping -  mcd_brief_planet_pulse" src="https://github.com/user-attachments/assets/3b1b939b-902c-4dc1-a8d8-2374985e2bf3" />
 
 ### Indicators
 
 | Conceptual name | Logical name | Description | Example | Specifications | Postgres type | Constraints |
 |---|---|---|---|---|---|---|
-| Year | indicator_year | Year used to identify the country's indicators | 2026 | Current year or several years past | Integer | PK. UN(1) |
-| Forest area | forest_area | Forest area (% of land area) is the share of total land area under natural or planted stands of trees of at least 5 meters in situ, whether productive or not. Excludes tree stands in agricultural production systems (fruit plantations, agroforestry) and trees in urban parks and gardens. | 0.6111 | Min : 0,01 | decimal(15,3) | MAND(2) |
-| CO2 emission | co2_emission | CO₂ occurs naturally in the atmosphere. It plays a key role in the Earth's carbon cycle and is constantly transferred between different environments. A very large proportion of CO₂ is dissolved and stored in the oceans, which act as carbon sinks. | 272 tonnes | Min : 0,01 | decimal(15,3) | MAND(2) |
-| PM2.5 exposure | pm25_exposure | Population-weighted exposure to ambient PM2.5 pollution is the average level of exposure of a nation's population to suspended particles measuring less than 2.5 microns in aerodynamic diameter. | 17,5 µg/m³ | Min : 0,01 | decimal(15,3) | MAND(2) |
-| Renewable energy share | renewable_energy_share | Share of renewable energy (solar, biogas, plant-based sources, etc.) | 0.465 | Min : 0,01 | decimal(15,3) | MAND(2) |
+| Year | indicator_year | Year used to identify the country's indicators | 2026 | Current year or several years past | Integer | PK. UN |
+| Forest area | forest_area | Forest area (% of land area) is the share of total land area under natural or planted stands of trees of at least 5 meters in situ, whether productive or not. Excludes tree stands in agricultural production systems (fruit plantations, agroforestry) and trees in urban parks and gardens. | 0.6111 | Min : 0,01 | decimal(15,3) | MAND |
+| CO2 emission | co2_emission | CO₂ occurs naturally in the atmosphere. It plays a key role in the Earth's carbon cycle and is constantly transferred between different environments. A very large proportion of CO₂ is dissolved and stored in the oceans, which act as carbon sinks. | 272 tonnes | Min : 0,01 | decimal(15,3) | MAND |
+| PM2.5 exposure | pm25_exposure | Population-weighted exposure to ambient PM2.5 pollution is the average level of exposure of a nation's population to suspended particles measuring less than 2.5 microns in aerodynamic diameter. | 17,5 µg/m³ | Min : 0,01 | decimal(15,3) | MAND |
+| Renewable energy share | renewable_energy_share | Share of renewable energy (solar, biogas, plant-based sources, etc.) | 0.465 | Min : 0,01 | decimal(15,3) | MAND |
 
 **Data dictionary legend**
 
