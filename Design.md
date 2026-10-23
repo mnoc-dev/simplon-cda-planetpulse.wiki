@@ -69,10 +69,10 @@ COUNTRY | ISO code | iso_code | ISO code for each country | FR | Two-character c
 | Conceptual name | Logical name | Description | Example | Specifications | Postgres type | Constraints |
 |---|---|---|---|---|---|---|
 | Year | indicator_year | Year used to identify the country's indicators | 2026 | Current year or several years past | Integer | PK. UN |
-| Forest area | forest_area | Forest area (% of land area) is the share of total land area under natural or planted stands of trees of at least 5 meters in situ, whether productive or not. Excludes tree stands in agricultural production systems (fruit plantations, agroforestry) and trees in urban parks and gardens. | 0.6111 | Min : 0,01 | decimal(15,3) | MAND |
-| CO2 emission | co2_emission | CO₂ occurs naturally in the atmosphere. It plays a key role in the Earth's carbon cycle and is constantly transferred between different environments. A very large proportion of CO₂ is dissolved and stored in the oceans, which act as carbon sinks. | 272 tonnes | Min : 0,01 | decimal(15,3) | MAND |
-| PM2.5 exposure | pm25_exposure | Population-weighted exposure to ambient PM2.5 pollution is the average level of exposure of a nation's population to suspended particles measuring less than 2.5 microns in aerodynamic diameter. | 17,5 µg/m³ | Min : 0,01 | decimal(15,3) | MAND |
-| Renewable energy share | renewable_energy_share | Share of renewable energy (solar, biogas, plant-based sources, etc.) | 0.465 | Min : 0,01 | decimal(15,3) | MAND |
+| Forest area | forest_area | Forest area (% of land area) is the share of total land area under natural or planted stands of trees of at least 5 meters in situ, whether productive or not. Excludes tree stands in agricultural production systems (fruit plantations, agroforestry) and trees in urban parks and gardens. | 0.6111 | Min : 0,01 | numeric(15,3) | MAND |
+| CO2 emission | co2_emission | CO₂ occurs naturally in the atmosphere. It plays a key role in the Earth's carbon cycle and is constantly transferred between different environments. A very large proportion of CO₂ is dissolved and stored in the oceans, which act as carbon sinks. | 272 tonnes | Min : 0,01 | numeric(15,3) | MAND |
+| PM2.5 exposure | pm25_exposure | Population-weighted exposure to ambient PM2.5 pollution is the average level of exposure of a nation's population to suspended particles measuring less than 2.5 microns in aerodynamic diameter. | 17,5 µg/m³ | Min : 0,01 | numeric(15,3) | MAND |
+| Renewable energy share | renewable_energy_share | Share of renewable energy (solar, biogas, plant-based sources, etc.) | 0.465 | Min : 0,01 | numeric(15,3) | MAND |
 
 **Data dictionary legend**
 
