@@ -17,6 +17,9 @@ PR will be between "develop" and "integration".
 
 _(example : "feature/create-environmental-indicator")_
 ***
+**PR Strategy :**
+Reviewers: Every collaborators
+Minimum 2 reviewers to valid a PR.
 * The "slice/[micro-feature]" branch : common tasks-Pull request to Develop branch
 
 _(example : "slice/micro-feature")_
