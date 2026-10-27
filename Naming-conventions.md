@@ -24,26 +24,51 @@ example : git commit  -m  "#16 build: corean heart"
 
 ## Folders and files
 
+### Front 
+
 **Kebab case**
-- Front folders
+- folders
 - html
 - css
 
 **Pascal case**
 - Javascript files
 
-## Database file conventions
-we split our scripts in a 2-subfolders tree called "database" :
+### Database
+Scripts are organized in a 'database' folder, divided into two subfolders:
 
-
-### 1.src : directories "ddl" and "dml"
+### 1. src : 
+Contains SQL scripts for to define or modify database schemas.
 
 **ddl:**
-
-- script-name.ddl.sql
+- Example: script-name.ddl.sql
 
 **dml:**
+- Example: script-name.dml.sql
 
-- script-name.dml.sql
+### 2. test : only for local testing
+Constains SQL script for local testing and must not be committed
 
-### 2.test : only local
+### Back
+
+Project follows java naming conventions for java files :
+
+**Reverse domain name**
+- packages
+
+Examples com.maps.google
+
+**Pascal case**
+- classes
+
+Example : IndicatorController
+
+**CamelCase**
+- Methods, variables
+
+Examples : getYear(), isValid
+
+**Upper snake case**
+- Constants
+
+Example : BASE_URL
