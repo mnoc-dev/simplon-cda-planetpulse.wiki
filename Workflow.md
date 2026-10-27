@@ -13,8 +13,14 @@ PR will be between "develop" and "integration".
 * The "develop" branch : where we reassemble our code where we push often.
 
 ***
-Feature/slice branch : development of specific functionality
-(example : "feature/create-environmental-indicator")
+* Feature/slice branch : development of specific functionality
+
+_(example : "feature/create-environmental-indicator")_
+***
+* The "slice/[micro-feature]" branch : common tasks-Pull request to Develop branch
+
+_(example : "slice/micro-feature")_
+
 
 <img width="748" height="663" alt="image" src="https://github.com/user-attachments/assets/fc0877e0-cf8e-4c2e-ae84-f49d0f541da7" />
 
