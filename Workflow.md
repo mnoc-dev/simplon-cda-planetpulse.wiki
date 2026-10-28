@@ -57,9 +57,17 @@ simplon-cda-planetpulse/
 │           ├── component1.js
 │           └── component1.css
 ├── back/
+│   └── src/main/java
+│       └── co/simplon/planet_pulse
+│           ├── controllers
+│           ├── dtos
+│           ├── entities
+│           ├── repositories
+│           ├── services
+│           └── BackApplication.java
 └── database/
     ├── tests/
-    ├── src/
+    └── src/
         ├── dml/
-        ├── ddl/
+        └── ddl/
 ```
