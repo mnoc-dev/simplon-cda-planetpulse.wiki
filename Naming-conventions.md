@@ -72,3 +72,8 @@ Examples : getYear(), isValid
 - Constants
 
 Example : BASE_URL
+
+**Class**
+-Suffix with package name
+
+Example : TargetServices
