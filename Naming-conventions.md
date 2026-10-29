@@ -22,7 +22,7 @@ example : git branch "feature/import-countries"
 
 example : git commit  -m  "#16 build: corean heart"
 
-## Folders and files
+## Folders and files:
 
 ### Front 
 
