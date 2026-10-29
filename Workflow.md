@@ -62,9 +62,9 @@ simplon-cda-planetpulse/
 │           ├── controllers
 │           ├── dtos
 │           │    ├── out
-│           │    ├── in
-│           │       ├── TargetEdit.java
-│           │       └──validators/
+│           │    └── in
+│           │      ├── TargetEdit.java
+│           │      └──validators/
 │           │        
 │           ├── entities
 │           │
