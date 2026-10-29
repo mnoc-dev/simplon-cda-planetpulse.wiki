@@ -34,10 +34,10 @@ example : git commit  -m  "#16 build: corean heart"
 **Pascal case**
 - Javascript files
 
-**Database**
+### Database
 Scripts are organized in a 'database' folder, divided into two subfolders:
 
-** 1. src : **
+**1. src :**
 Contains SQL scripts for to define or modify database schemas.
 
 **ddl:**
@@ -46,7 +46,7 @@ Contains SQL scripts for to define or modify database schemas.
 **dml:**
 - Example: script-name.dml.sql
 
-** 2. test : only for local testing**
+**2. test : only for local testing**
 Constains SQL script for local testing and must not be committed
 
 ### Back
@@ -61,7 +61,9 @@ Examples com.maps.google
 **Pascal case**
 - classes
 
-Example : IndicatorController
+Classes are suffixed by package name (except for classes inside entity and dto packages)
+
+Example : IndicatorController, TargetServices, Note, CountryView.
 
 **CamelCase**
 - Methods, variables
@@ -72,8 +74,3 @@ Examples : getYear(), isValid
 - Constants
 
 Example : BASE_URL
-
-**Class**
--Suffix with package name
-
-Example : TargetServices
