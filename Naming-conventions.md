@@ -34,10 +34,10 @@ example : git commit  -m  "#16 build: corean heart"
 **Pascal case**
 - Javascript files
 
-### Database
+**Database**
 Scripts are organized in a 'database' folder, divided into two subfolders:
 
-### 1. src : 
+** 1. src : **
 Contains SQL scripts for to define or modify database schemas.
 
 **ddl:**
