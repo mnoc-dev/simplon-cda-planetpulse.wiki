@@ -46,7 +46,7 @@ Contains SQL scripts for to define or modify database schemas.
 **dml:**
 - Example: script-name.dml.sql
 
-### 2. test : only for local testing
+** 2. test : only for local testing**
 Constains SQL script for local testing and must not be committed
 
 ### Back
