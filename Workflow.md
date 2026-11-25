@@ -65,7 +65,10 @@ simplon-cda-planetpulse/
 │           │    └── in
 │           │      ├── TargetEdit.java
 │           │      └──validators/                   
-│           ├── entities           
+│           ├── entities
+│           ├── exceptions
+│           │    ├── GlobalControllerAdvice.java
+│           │    └── NotFoundException.java
 │           ├── repositories
 │           ├── services
 │           └── BackApplication.java
