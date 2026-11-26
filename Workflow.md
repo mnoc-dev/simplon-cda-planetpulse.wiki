@@ -68,7 +68,7 @@ simplon-cda-planetpulse/
 │           ├── entities
 │           ├── exceptions
 │           │    ├── GlobalControllerAdvice.java
-│           │    └── NotFoundException.java
+│           │    └── ResourceNotFoundException.java
 │           ├── repositories
 │           ├── services
 │           └── BackApplication.java
